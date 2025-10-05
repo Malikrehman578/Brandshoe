@@ -1,0 +1,1 @@
+import React from 'react'; export default function App(){ return (<div style={{fontFamily:'Arial',padding:20}}> <h1>Welcome to ShoeMart</h1> <p>Open the admin at <code>/admin</code> (local) to add products after backend & DB are running.</p> </div>); }
